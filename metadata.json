@@ -1,0 +1,7 @@
+{
+  "name": "SmartKrishi Platform",
+  "description": "A digital platform connecting farmers with agricultural equipment owners for easy booking and service management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
